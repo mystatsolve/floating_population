@@ -1,0 +1,12 @@
+# 유동인구 카운팅 프로그램에 필요한 파이썬 패키지 목록
+# 설치:  pip install -r requirements.txt
+#
+# 참고: GPU(CUDA) 가속을 쓰려면 본인 환경에 맞는 PyTorch를 별도 설치하세요.
+#       (https://pytorch.org 에서 CUDA 버전에 맞는 설치 명령 확인)
+
+ultralytics>=8.3.0      # YOLO11 객체 탐지 + ByteTrack 추적
+opencv-python>=4.8.0    # 영상 입출력 및 시각화(박스/선/글자 그리기)
+numpy>=1.24.0           # 수치 배열 계산(좌표/색상표)
+pandas>=2.0.0           # 표 데이터 처리 및 CSV 저장
+matplotlib>=3.7.0       # 막대그래프 / 이동경로 이미지
+lap>=0.5.12             # ByteTrack 의 박스 매칭(헝가리안 알고리즘)에 필요

@@ -1,0 +1,35 @@
+# ===== 대용량 미디어 (깃허브에 올리지 않음) =====
+# 입력 영상 / 결과 영상은 용량이 커서 저장소에 포함하지 않습니다.
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# ===== YOLO 모델 가중치 (최초 실행 시 자동 다운로드됨) =====
+*.pt
+
+# ===== 결과물 중 대용량은 제외, 작은 이미지/표/요약만 선택적으로 포함 =====
+# (output 폴더 전체는 무시하되, 보여주기용 산출물은 아래에서 예외 처리)
+output*/**
+!output*/
+!output*/trajectories.png
+!output*/counts_by_interval.png
+!output*/counts_by_interval.csv
+!output*/summary.txt
+
+# ===== 파이썬 캐시/임시 파일 =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# ===== 가상환경 =====
+.venv/
+venv/
+env/
+
+# ===== 에디터/OS =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
